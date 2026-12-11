@@ -26,7 +26,6 @@ I'm a **Computer Science & Engineering** undergraduate at **American Internation
 | | |
 |---|---|
 | 🎓 **Studying** | B.Sc. in CSE, AIUB (Sep 2023 – May 2027, expected) |
-| 📈 **CGPA** | 3.82 / 4.00 |
 | 🔬 **Focus** | Machine Learning · Data Science · AI · IoT |
 | 🏅 **Recognition** | Dean's Award · Merit Scholarship · Academic Scholarship |
 | 🦊 **Community** | Diversity Lead, Firefox@AIUB · Member, AIUB Computer Club |
