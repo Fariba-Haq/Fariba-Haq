@@ -83,9 +83,9 @@ I'm a **Computer Science & Engineering** undergraduate at **American Internation
 
 | Paper | Venue | Status |
 |---|---|---|
-| Cross Subject Generalization in WiFi CSI-Based Human Activity Recognition: A Dual-Stream Amplitude Temporal Gradient Approach | ICCCIT 2026 | 🕒 Submitted, notification pending |
-| Composition Controlled Feature Selection Stability in IoT Intrusion Detection: A Study on CIC-IoT2023 | ICCCIT 2026 | 🕒 Submitted, notification pending |
-| EcoBot: A Fire-Safe, Priority-Arbitrated, Wireless Dual-ESP32 Robot Garbage Detection and ToF Augmented Obstacle Avoidance using FOMO | ICREST 2027 | 🕒 Submitted, notification pending |
+| Cross Subject Generalization in WiFi CSI-Based Human Activity Recognition: A Dual-Stream Amplitude Temporal Gradient Approach | Submitted, notification pending |
+| Composition Controlled Feature Selection Stability in IoT Intrusion Detection: A Study on CIC-IoT2023 | ICCCIT 2026 | 🕒 Accepted |
+| EcoBot: A Fire-Safe, Priority-Arbitrated, Wireless Dual-ESP32 Robot Garbage Detection and ToF Augmented Obstacle Avoidance using FOMO | ECCE 2027 | 🕒 Submitted, notification pending |
 
 ---
 
