@@ -74,7 +74,7 @@ I'm a **Computer Science & Engineering** undergraduate at **American Internation
 | 🤖 **[EcoBot](https://github.com/Mehjabin001/ecobot)** | Hardware-based robot with a research paper submitted to ICREST 2027 | C++ · Arduino · ESP32 |
 | 💼 **[Job Portal](https://github.com/DURJOYSAHA21/JOB-PORTAL)** | Web app for job listings and applications (Web Technology course) | HTML · CSS · JS · PHP |
 | 🛍️ **[StoreScores](https://github.com/SadiSalman/StoreScores)** | Software application built in C# | C# |
-| 🚕 **CampusRyde(https://github.com/prottoy94/project-simulator--G2)** | UI design for a software product idea | Figma |
+| 🚕 **[CampusRyde](https://github.com/prottoy94/project-simulator--G2)** | UI design for a software product idea | Figma |
 | 📸 **[Life of a Photographer](https://github.com/Fariba-Haq/Computer-Graphics)** | Graphics application | C++ |
 
 ---
